@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center"
+        android:background="#F5F5F5">
+
+        <!-- Exibição de Status -->
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Carro: DESLIGADO"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/txtCombustivel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Combustível: Vazio"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/txtVelocidade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Velocidade: 0 km/h"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#D32F2F"
+            android:layout_marginBottom="40dp"/>
+
+        <!-- Botões de Ação -->
+        <Button
+            android:id="@+id/btnAbastecer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Abastecer Carro"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnLigar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ligar Carro"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnAumentar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aumentar Velocidade"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnReduzir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reduzir Velocidade"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnDesligar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Desligar Carro" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
